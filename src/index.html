@@ -3,10 +3,186 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="styles.css"/>
-    <title>Document</title>
+    <title>StaySharp — Profile</title>
 </head>
 <body>
+
+    <nav class="navbar">
+        <div class="navbar__brand">
+            <span class="navbar__logo"></span>
+            <span class="navbar__name">StaySharp</span>
+        </div>
+        <ul class="navbar__links">
+            <li><a href="#">Skill Tree</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">Quests</a></li>
+            <li><a href="#">Achievements</a></li>
+        </ul>
+        <div class="navbar__icons">
+            <span class="navbar__icon" aria-label="Notifications">🔔</span>
+            <span class="navbar__icon" aria-label="Settings">⚙️</span>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- Profile Header -->
+        <section class="profile-header card">
+            <div class="profile-header__avatar"></div>
+
+            <div class="profile-header__info">
+                <div class="profile-header__top">
+                    <div>
+                        <h1 class="profile-header__name">Mirza</h1>
+                        <p class="profile-header__subtitle">Level 12 &bull; Code Paladin</p>
+                    </div>
+                    <div class="profile-header__actions">
+                        <button class="btn btn--outline">Edit Profile</button>
+                        <button class="btn btn--outline">Settings</button>
+                        <div class="profile-header__decos">
+                            <span>🔥</span>
+                            <span>💧</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="xp-section">
+                    <span class="xp-label">XP: 3,420 / 5,000</span>
+                    <div class="progress-bar">
+                        <div class="progress-bar__fill" style="width: 68%"></div>
+                    </div>
+                </div>
+
+                <div class="profile-header__stats">
+                    <span class="profile-stat">🔥 Daily Streak: <strong>27 Days</strong></span>
+                    <span class="profile-stat">🛡️ Quests Completed: <strong>36</strong></span>
+                    <span class="profile-stat profile-stat--mobile">📖 Lessons: <strong>142</strong></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Quest -->
+        <section class="current-quest-section">
+            <h2 class="section-label">CURRENT QUEST</h2>
+            <div class="card card--bright current-quest-card">
+                <h3 class="current-quest__title">Master Async/Await</h3>
+                <button class="btn btn--primary quest-continue-btn">CONTINUE QUEST</button>
+                <div class="current-quest__progress">
+                    <span class="progress-label">Progress: 68%</span>
+                    <div class="progress-bar">
+                        <div class="progress-bar__fill" style="width: 68%"></div>
+                    </div>
+                    <span class="xp-gain">XP +200</span>
+                </div>
+                <p class="current-quest__objective">Objective: Learn how tasks work under the hood</p>
+            </div>
+        </section>
+
+        <!-- Stats Row (desktop only) -->
+        <div class="stats-row">
+            <div class="stat-card card">
+                <span class="stat-card__icon">🔥</span>
+                <span class="stat-card__value">27 Days</span>
+                <span class="stat-card__label">Daily Streak</span>
+            </div>
+            <div class="stat-card card">
+                <span class="stat-card__icon">📖</span>
+                <span class="stat-card__value">142 Lessons</span>
+                <span class="stat-card__label">Lesson Streak</span>
+            </div>
+            <div class="stat-card card">
+                <span class="stat-card__icon">🏆</span>
+                <span class="stat-card__value">36 Quests</span>
+                <span class="stat-card__label">Quests Completed</span>
+            </div>
+            <div class="stat-card card">
+                <span class="stat-card__icon">⚡</span>
+                <span class="stat-card__value">480 XP</span>
+                <span class="stat-card__label">XP This Week</span>
+            </div>
+        </div>
+
+        <!-- Recommended Quests -->
+        <section class="recommended-quests-section">
+            <h2 class="section-label">RECOMMENDED QUESTS</h2>
+            <div class="quest-grid">
+                <div class="quest-card card">
+                    <h4 class="quest-card__title">Build a REST API</h4>
+                    <div class="quest-card__meta">
+                        <span class="xp-gain">+180 XP</span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn btn--primary btn--full">START QUEST</button>
+                </div>
+                <div class="quest-card card">
+                    <h4 class="quest-card__title">Explore LINQ Magic</h4>
+                    <div class="quest-card__meta">
+                        <span class="xp-gain">+150 XP</span>
+                        <span class="stars">★★★★<span class="stars--empty">★</span></span>
+                    </div>
+                    <button class="btn btn--primary btn--full">START QUEST</button>
+                </div>
+                <div class="quest-card card">
+                    <h4 class="quest-card__title">Dependency Injection Mastery</h4>
+                    <div class="quest-card__meta">
+                        <span class="xp-gain">+200 XP</span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn btn--primary btn--full">START QUEST</button>
+                </div>
+                <div class="quest-card card">
+                    <h4 class="quest-card__title">Middleware Boss Fight</h4>
+                    <div class="quest-card__meta">
+                        <span class="xp-gain">+220 XP</span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn btn--primary btn--full">START QUEST</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Completed Quests -->
+        <section class="completed-quests-section">
+            <h2 class="section-label">COMPLETED QUESTS</h2>
+            <div class="card">
+                <ul class="completed-list">
+                    <li class="completed-list__item">
+                        <span class="completed-check">✓</span>
+                        <span class="completed-name">Async Apprentice</span>
+                        <span class="completed-date">Completed on July 12</span>
+                    </li>
+                    <li class="completed-list__item">
+                        <span class="completed-check">✓</span>
+                        <span class="completed-name">LINQ Ranger</span>
+                        <span class="completed-date">Completed on July 5</span>
+                    </li>
+                    <li class="completed-list__item">
+                        <span class="completed-check">✓</span>
+                        <span class="completed-name">API Architect</span>
+                        <span class="completed-date">Completed on June 28</span>
+                    </li>
+                    <li class="completed-list__item">
+                        <span class="completed-check">✓</span>
+                        <span class="completed-name">EF Core Blacksmith</span>
+                        <span class="completed-date">Completed on June 20</span>
+                    </li>
+                </ul>
+                <div class="completed-quests__footer">
+                    <button class="btn btn--gold">YOUR ALL MERODEMENT!</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Tagy Flagy &copy; Bitk &nbsp;|&nbsp; <a href="#">About</a> &nbsp;|&nbsp; <a href="#">Contact</a> &nbsp;|&nbsp; <a href="#">Gittice</a> &nbsp;|&nbsp; <a href="#">Phartcy Aoay</a> &nbsp;&nbsp; 🐦 📘</p>
+    </footer>
+
     <script src="scirpts.js"></script>
 </body>
 </html>
